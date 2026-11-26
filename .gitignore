@@ -1,0 +1,11 @@
+.next/
+node_modules/
+.env*
+!.env.example
+coverage/
+*.tsbuildinfo
+.neon
+
+.audit/
+.serena/
+.DS_Store
